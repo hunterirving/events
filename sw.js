@@ -49,7 +49,7 @@ self.addEventListener("activate", (e) => e.waitUntil(
 		self.clients.claim(),
 		// drop old cache versions (e.g. superseded shells/tiles)
 		caches.keys().then((keys) => Promise.all(
-			keys.filter((k) => !KEEP.has(k)).map((k) => caches.delete(k))
+			keys.filter((k) => /^(app-shell|map-tiles)-/.test(k) && !KEEP.has(k)).map((k) => caches.delete(k))
 		)),
 	])
 ));
