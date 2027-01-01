@@ -3,16 +3,16 @@
 community-scale infrastructure for local meetups and workshops.<br><br>
 
 <h3 align="center">
-	<a href="https://hunterirving.github.io/events"><img src="readme_images/screenshot.jpg" width=235>
+	<a href="https://hunterirving.com/events"><img src="readme_images/screenshot.jpg" width=235>
 	</a>
 	<br>
-	<a href="https://hunterirving.github.io/events">demo</a><br><br>
+	<a href="https://hunterirving.com/events">demo</a><br><br>
 </h3>
 
 ## features
 - auto-generated printable flyers
 - RSVP by E-mail
-- installable as a [Progressive Web App](https://hunterirving.github.io/web_workshop/pages/pwa) for offline use
+- installable as a [Progressive Web App](https://hunterirving.com/web_workshop/pages/pwa) for offline use
 
 ## usage
 add an `events.json` file to `resources/` to override the events from `demo.json`.
